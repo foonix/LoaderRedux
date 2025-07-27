@@ -112,7 +112,7 @@ end
 
 -- called when entity was rotated or non loader was built
 function snapping.check_for_loaders(event)
-  local entity = event.created_entity or event.entity
+  local entity = event.entity
   if snapTypes[entity.type] then
     local loaders = find_loader_by_entity(entity)
     for _, loader in pairs(loaders) do

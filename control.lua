@@ -54,7 +54,7 @@ end)
 
 --Snap loaders on built or correct existing loaders when building next to them.
 script.on_event({defines.events.on_built_entity, defines.events.on_robot_built_entity}, function(event)
-  local entity = event.created_entity
+  local entity = event.entity
   if entity.type == "loader" and storage.supported_loaders[entity.name] then
     if use_snapping then
       snapping.snap_loader(entity, event)
