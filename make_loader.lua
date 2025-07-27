@@ -66,6 +66,7 @@ function lr_make_loader.make_loader_entity(name, belt, tint, next_upgrade)
       tint = tint,
     },
   }
+  loader.icon = nil -- not needed anymore, if .icons  exists
 
   loader.structure.front_patch = {
     sheet = {
