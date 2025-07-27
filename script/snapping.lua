@@ -26,48 +26,42 @@ local function snap_loader_to_target(loader, entity, event)
     return
   end
 
-  -- loader facing
-  -- north 0: Loader 0 output or 4 input
-  -- east  2: Loader 2 output or 6 input
-  -- south 4: Loader 4 output or 0 input
-  -- west  6: Loader 6 output or 2 input
-
   local direction = loader.direction
   local loader_type = loader.loader_type
 
-  if loader.direction == 0 or loader.direction == 4 then -- loader and entity are aligned vertically
+  if loader.direction == defines.direction.north or loader.direction == defines.direction.south then -- loader and entity are aligned vertically
     if loader.position.y > entity.position.y then
-      if entity.direction == 4 then
-        direction = 4
+      if entity.direction == defines.direction.south then
+        direction = defines.direction.south
         loader_type = "input"
       else
-        direction = 0
+        direction = defines.direction.north
         loader_type = "output"
       end
     elseif loader.position.y < entity.position.y then
-      if entity.direction == 0 then
-        direction = 0
+      if entity.direction == defines.direction.north then
+        direction = defines.direction.north
         loader_type = "input"
       else
-        direction = 4
+        direction = defines.direction.south
         loader_type = "output"
       end
     end
   else -- loader and entity are aligned horizontally
     if loader.position.x > entity.position.x then
-      if entity.direction == 2 then
-        direction = 2
+      if entity.direction == defines.direction.east then
+        direction = defines.direction.east
         loader_type = "input"
       else
-        direction = 6
+        direction = defines.direction.west
         loader_type = "output"
       end
     elseif loader.position.x < entity.position.x then
-      if entity.direction == 6 then
-        direction = 6
+      if entity.direction == defines.direction.west then
+        direction = defines.direction.west
         loader_type = "input"
       else
-        direction = 2
+        direction = defines.direction.east
         loader_type = "output"
       end
     end
