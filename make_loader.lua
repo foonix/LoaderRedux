@@ -21,13 +21,11 @@ function lr_make_loader.make_loader_item(name, subgroup, order, tint)
       {
         icon = "__LoaderRedux__/graphics/icon/icon-loader-base.png",
         icon_size = 64,
-        icon_mipmaps = 4,
       },
       -- Mask
       {
         icon = "__LoaderRedux__/graphics/icon/icon-loader-mask.png",
         icon_size = 64,
-        icon_mipmaps = 4,
         tint = tint,
       },
     },
@@ -60,13 +58,11 @@ function lr_make_loader.make_loader_entity(name, belt, tint, next_upgrade)
     {
       icon = "__LoaderRedux__/graphics/icon/icon-loader-base.png",
       icon_size = 64,
-      icon_mipmaps = 4,
     },
     -- Mask
     {
       icon = "__LoaderRedux__/graphics/icon/icon-loader-mask.png",
       icon_size = 64,
-      icon_mipmaps = 4,
       tint = tint,
     },
   }
