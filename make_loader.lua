@@ -72,19 +72,11 @@ function lr_make_loader.make_loader_entity(name, belt, tint, next_upgrade)
     sheet = {
       filename= "__LoaderRedux__/graphics/entity/loader-front-patch.png",
       priority = "extra-high",
-      width = 94,
-      height = 79,
-      shift = util.by_pixel(10, 2),
-      hr_version = {
-        filename= "__LoaderRedux__/graphics/entity/hr-loader-front-patch.png",
-        priority = "extra-high",
-        width = 186,
-        height = 155,
-        shift = util.by_pixel(9.5, 1.5),
-        scale = 0.5,
-      }
+      width = 186,
+      height = 155,
+      shift = util.by_pixel(9.5, 1.5),
+      scale = 0.5,
     }
-
   }
   loader.structure.direction_in = {
     sheets = {
@@ -92,72 +84,41 @@ function lr_make_loader.make_loader_entity(name, belt, tint, next_upgrade)
       {
         filename= "__LoaderRedux__/graphics/entity/loader-base.png",
         priority = "extra-high",
-        width = 94,
-        height = 79,
-        shift = util.by_pixel(10, 2),
-        hr_version = {
-          filename= "__LoaderRedux__/graphics/entity/hr-loader-base.png",
-          priority = "extra-high",
-          width = 186,
-          height = 155,
-          shift = util.by_pixel(9.5, 1.5),
-          scale = 0.5,
-        }
+        width = 186,
+        height = 155,
+        shift = util.by_pixel(9.5, 1.5),
+        scale = 0.5,
       },
       -- Mask
       {
         filename= "__LoaderRedux__/graphics/entity/loader-mask.png",
         priority = "extra-high",
-        width = 94,
-        height = 79,
-        shift = util.by_pixel(10, 2),
+        width = 186,
+        height = 155,
+        shift = util.by_pixel(9.5, 1.5),
         tint = tint,
-        hr_version = {
-          filename= "__LoaderRedux__/graphics/entity/hr-loader-mask.png",
-          priority = "extra-high",
-          width = 186,
-          height = 155,
-          shift = util.by_pixel(9.5, 1.5),
-          tint = tint,
-          scale = 0.5,
-        }
+        scale = 0.5,
       },
       -- Shadow
       {
         filename= "__LoaderRedux__/graphics/entity/loader-shadow.png",
         priority = "extra-high",
-        width = 94,
-        height = 79,
-        shift = util.by_pixel(10, 2),
+        width = 186,
+        height = 155,
+        shift = util.by_pixel(9.5, 1.5),
         draw_as_shadow = true,
-        hr_version = {
-          filename= "__LoaderRedux__/graphics/entity/hr-loader-shadow.png",
-          priority = "extra-high",
-          width = 186,
-          height = 155,
-          shift = util.by_pixel(9.5, 1.5),
-          draw_as_shadow = true,
-          scale = 0.5,
-        }
+        scale = 0.5,
       },
       -- Lights
       {
         filename= "__LoaderRedux__/graphics/entity/loader-lights.png",
         priority = "extra-high",
-        width = 94,
-        height = 79,
-        shift = util.by_pixel(10, 2),
+        width = 186,
+        height = 155,
+        shift = util.by_pixel(9.5, 1.5),
         draw_as_light = true,
-        hr_version = {
-          filename= "__LoaderRedux__/graphics/entity/hr-loader-lights.png",
-          priority = "extra-high",
-          width = 186,
-          height = 155,
-          shift = util.by_pixel(9.5, 1.5),
-          draw_as_light = true,
-          scale = 0.5,
-        }
-      },
+        scale = 0.5,
+      }
     }
   }
   loader.structure.direction_out = {
@@ -166,75 +127,42 @@ function lr_make_loader.make_loader_entity(name, belt, tint, next_upgrade)
       {
         filename= "__LoaderRedux__/graphics/entity/loader-base.png",
         priority = "extra-high",
-        y = 79,
-        width = 94,
-        height = 79,
-        shift = util.by_pixel(10, 2),
-        hr_version = {
-          filename= "__LoaderRedux__/graphics/entity/hr-loader-base.png",
-          priority = "extra-high",
-          y = 155,
-          width = 186,
-          height = 155,
-          shift = util.by_pixel(9.5, 1.5),
-          scale = 0.5,
-        }
+        y = 155,
+        width = 186,
+        height = 155,
+        shift = util.by_pixel(9.5, 1.5),
+        scale = 0.5,
       },
       -- Mask
       {
         filename= "__LoaderRedux__/graphics/entity/loader-mask.png",
         priority = "extra-high",
-        width = 94,
-        height = 79,
-        shift = util.by_pixel(10, 2),
+        width = 186,
+        height = 155,
+        shift = util.by_pixel(9.5, 1.5),
         tint = tint,
-        hr_version = {
-          filename= "__LoaderRedux__/graphics/entity/hr-loader-mask.png",
-          priority = "extra-high",
-          width = 186,
-          height = 155,
-          shift = util.by_pixel(9.5, 1.5),
-          tint = tint,
-          scale = 0.5,
-        }
+        scale = 0.5,
       },
       -- Shadow
       {
         filename= "__LoaderRedux__/graphics/entity/loader-shadow.png",
         priority = "extra-high",
-        width = 94,
-        height = 79,
-        shift = util.by_pixel(10, 2),
+        width = 186,
+        height = 155,
+        shift = util.by_pixel(9.5, 1.5),
         draw_as_shadow = true,
-        hr_version = {
-          filename= "__LoaderRedux__/graphics/entity/hr-loader-shadow.png",
-          priority = "extra-high",
-          width = 186,
-          height = 155,
-          shift = util.by_pixel(9.5, 1.5),
-          draw_as_shadow = true,
-          scale = 0.5,
-        }
+        scale = 0.5,
       },
       -- Lights
       {
         filename= "__LoaderRedux__/graphics/entity/loader-lights.png",
         priority = "extra-high",
-        y = 79,
-        width = 94,
-        height = 79,
-        shift = util.by_pixel(10, 2),
+        y = 155,
+        width = 186,
+        height = 155,
+        shift = util.by_pixel(9.5, 1.5),
         draw_as_light = true,
-        hr_version = {
-          filename= "__LoaderRedux__/graphics/entity/hr-loader-lights.png",
-          priority = "extra-high",
-          y = 155,
-          width = 186,
-          height = 155,
-          shift = util.by_pixel(9.5, 1.5),
-          draw_as_light = true,
-          scale = 0.5,
-        }
+        scale = 0.5,
       },
     }
   }
