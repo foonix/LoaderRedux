@@ -23,7 +23,7 @@
         "settings",
         "rcon",
         "rendering",
-        "global",
+        "storage",
         "log",
         "defines",
         "serpent",

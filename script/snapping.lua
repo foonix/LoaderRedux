@@ -89,7 +89,7 @@ local function find_loader_by_entity(entity)
     {position.x + box.left_top.x-1, position.y + box.left_top.y-1},
     {position.x + box.right_bottom.x + 1, position.y + box.right_bottom.y + 1}
   }
-  return entity.surface.find_entities_filtered{type="loader", name=global.supported_loader_names, area=area, force=entity.force}
+  return entity.surface.find_entities_filtered{type="loader", name=storage.supported_loader_names, area=area, force=entity.force}
 end
 
 -- returns entities in front and behind a given loader
