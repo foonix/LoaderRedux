@@ -40,7 +40,7 @@ data:extend({
   {
     type = "recipe",
     name = "express-loader",
-    category = "crafting-with-fluid",
+    categories = {"crafting-with-fluid"},
     enabled = false,
     hidden = false,
     energy_required = 5,
