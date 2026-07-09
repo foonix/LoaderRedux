@@ -119,12 +119,12 @@ function snapping.check_for_loaders(event)
     end
 
     -- also scan other exit of underground belt
-    if entity.type == "underground-belt" and entity.neighbours then
-      local loaders = find_loader_by_entity(entity.neighbours)
+    if entity.type == "underground-belt" and entity.underground_belt_neighbour then
+      local loaders = find_loader_by_entity(entity.underground_belt_neighbour)
       for _, loader in pairs(loaders) do
       local entities = find_entity_by_loader(loader)
         for _, ent in pairs(entities) do
-          if ent == entity.neighbours and ent ~= loader and snapTypes[ent.type] then
+          if ent == entity.underground_belt_neighbour and ent ~= loader and snapTypes[ent.type] then
             snap_loader_to_target(loader, ent, event)
           end
         end
